@@ -1,10 +1,36 @@
+<div align="center">
+
 # NEAI Connect
 
 **Standalone Windows Desktop Companion for [NEAI](https://neai.link)**
 
-NEAI Connect bridges your local Windows 10/11 workstation with the [NEAI](https://neai.link) multi-agent AI platform (`v1.1`), allowing NEAI's specialized agents to operate inside user-authorized local projects across **Blender**, **Godot**, **KiCad**, **BIMCraft**, **Odoo**, and **Arduino**—without exposing unrestricted shell access or uploading your entire workstation to the cloud.
+Connect your local **Blender**, **Godot**, **KiCad**, **BIMCraft**, **Odoo**, and **Arduino** workspaces securely to the [NEAI](https://neai.link) multi-agent AI platform (`v1.1`) — with zero Python setup required.
 
-> **Proprietary Software Notice:** NEAI Connect is free-to-download, **closed-source proprietary software** owned by Nichervan Emad (NEAI). This repository is the official public release distribution channel for verified Windows binaries, checksums, and documentation. See [LICENSE.txt](LICENSE.txt) and [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
+<br/>
+
+<a href="https://github.com/NichervanEmad/NEAI-Connect/releases/download/v1.1.0/NEAI-Connect-Setup.exe">
+  <img src="assets/download-windows-button.svg" alt="Download NEAI Connect for Windows" width="420" />
+</a>
+
+<br/>
+
+**[Direct Download: `NEAI-Connect-Setup.exe` (v1.1.0 · Windows 10/11 x64 · 31.6 MB)](https://github.com/NichervanEmad/NEAI-Connect/releases/download/v1.1.0/NEAI-Connect-Setup.exe)**
+
+[Official Release Page (`v1.1.0`)](https://github.com/NichervanEmad/NEAI-Connect/releases/tag/v1.1.0) · [SHA-256 Checksum](https://github.com/NichervanEmad/NEAI-Connect/releases/download/v1.1.0/NEAI-Connect-Setup.exe.sha256) · [Installation Guide](#installation--pairing) · [System Requirements](#system-requirements) · [Official NEAI Website](https://neai.link)
+
+</div>
+
+---
+
+> **Proprietary Software Notice:** NEAI Connect is free-to-download, **closed-source proprietary software** owned by Nichervan Emad (NEAI). No GitHub account is required to download. This repository is the official public release channel for verified Windows binaries, checksums, and documentation. See [LICENSE.txt](LICENSE.txt) and [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
+
+---
+
+## Quick Start (3 Simple Steps)
+
+1. **Download:** Click **[Download NEAI Connect for Windows](https://github.com/NichervanEmad/NEAI-Connect/releases/download/v1.1.0/NEAI-Connect-Setup.exe)** above to save `NEAI-Connect-Setup.exe`.
+2. **Install:** Run `NEAI-Connect-Setup.exe` as a standard Windows user (no Administrator privileges needed). If Windows SmartScreen appears for this unsigned binary, verify the `SHA-256` hash below first, then select **More info → Run anyway**.
+3. **Pair with NEAI:** Launch **NEAI Connect**, click **Pair**, and enter the 8-character code on **[neai.link/connect](https://neai.link/connect)**.
 
 ---
 
@@ -16,22 +42,23 @@ NEAI Connect bridges your local Windows 10/11 workstation with the [NEAI](https:
 
 ---
 
-## Download (Windows 10 / 11 x64)
+## Official Release & Checksum Verification
 
-Download the latest verified Windows installer and checksum directly from the **[Official GitHub Releases](https://github.com/NichervanEmad/NEAI-Connect/releases/latest)** page:
+- **Latest Release:** [`v1.1.0` on GitHub Releases](https://github.com/NichervanEmad/NEAI-Connect/releases/tag/v1.1.0)
+- **Windows Installer:** [`NEAI-Connect-Setup.exe`](https://github.com/NichervanEmad/NEAI-Connect/releases/download/v1.1.0/NEAI-Connect-Setup.exe) (`33,090,048` bytes / `31.6 MB`)
+- **Checksum File:** [`NEAI-Connect-Setup.exe.sha256`](https://github.com/NichervanEmad/NEAI-Connect/releases/download/v1.1.0/NEAI-Connect-Setup.exe.sha256)
+- **Expected `SHA-256`:**
+  ```text
+  50c91b83b861b26b8e39feb843956bb9355b48b5b8c096afb535d84542ba099a
+  ```
 
-- **Installer:** `NEAI-Connect-Setup.exe`
-- **Checksum:** `NEAI-Connect-Setup.exe.sha256`
+### Verify the Download in PowerShell (Recommended)
 
-### Verify the Download (Recommended)
-
-Before running the installer, verify its `SHA-256` hash in PowerShell:
+Before running the installer, confirm its `SHA-256` hash matches the official release:
 
 ```powershell
 Get-FileHash .\NEAI-Connect-Setup.exe -Algorithm SHA256
 ```
-
-Confirm the output matches the exact hash published in `NEAI-Connect-Setup.exe.sha256` on the matching GitHub Release.
 
 ### Windows SmartScreen Notice (Unsigned Binary)
 

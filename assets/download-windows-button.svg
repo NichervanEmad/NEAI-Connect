@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="68" viewBox="0 0 420 68" role="img" aria-label="Download NEAI Connect for Windows">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="418" height="66" rx="14" fill="url(#bg)" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="2" y="2" width="416" height="32" rx="13" fill="url(#shine)"/>
+  <!-- Download icon inside soft badge -->
+  <rect x="18" y="15" width="38" height="38" rx="10" fill="#ffffff" fill-opacity="0.18"/>
+  <path d="M37 24v13m0 0l-5-5m5 5l5-5M28 43h18" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Primary label -->
+  <text x="70" y="32" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" letter-spacing="-0.2">Download NEAI Connect for Windows</text>
+  <!-- Secondary metadata -->
+  <text x="70" y="50" fill="#e0f2fe" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">v1.1.0  •  Windows 10 / 11 (x64)  •  Free Installer (31.6 MB)</text>
+</svg>
