@@ -1,0 +1,16 @@
+*.exe
+*.zip
+*.pyd
+*.py
+*.pyc
+*.c
+*.pdb
+*.log
+*.sqlite
+*.sqlite3
+*.db
+.env
+.env.*
+__pycache__/
+Thumbs.db
+desktop.ini

@@ -1,0 +1,81 @@
+NEAI CONNECT PROPRIETARY SOFTWARE LICENSE AGREEMENT (EULA)
+Version 1.1.0 — Effective December 2026
+
+Copyright (c) 2026 Nichervan Emad (NEAI). All rights reserved.
+Website: https://neai.link
+Contact: nichervan_emad@neai.link
+
+1. PROPRIETARY OWNERSHIP
+NEAI Connect ("the Software") is proprietary, closed-source software owned by
+Nichervan Emad ("Licensor"). The Software is licensed, not sold. All title,
+ownership rights, and intellectual property rights in and to the Software remain
+exclusively with the Licensor, except for third-party components identified in
+THIRD_PARTY_NOTICES.txt.
+
+2. GRANT OF FREE USAGE LICENSE
+Subject to your compliance with this Agreement, the Licensor grants you a free,
+non-exclusive, non-transferable, non-sublicensable, revocable license to
+download, install, and run the unmodified binary distribution of NEAI Connect on
+Windows x64 computers that you own or control, solely to connect your local
+workstation and authorized applications to the official NEAI platform
+(https://neai.link).
+
+3. RESTRICTIONS
+Except as expressly permitted by Section 4 below or applicable mandatory law,
+you may not:
+  (a) copy, redistribute, resell, rent, lease, sublicense, or re-host the
+      Software or installer for commercial or public distribution without prior
+      written permission from the Licensor;
+  (b) modify, adapt, translate, or create derivative works of the proprietary
+      portions of the Software;
+  (c) decompile, disassemble, or reverse engineer the proprietary portions of
+      the Software;
+  (d) remove, obscure, or alter any copyright, trademark, license, or
+      third-party notice included with the Software; or
+  (e) use the Software to bypass NEAI authentication, authorization, workspace
+      boundaries, rate limits, or security controls.
+
+4. THIRD-PARTY & LGPL v3.0 RIGHTS (REQUIRED CARVE-OUT)
+The Software dynamically links unmodified third-party libraries licensed under
+the GNU Lesser General Public License v3.0 ("LGPL-3.0"), including Qt 6,
+PySide6 Essentials, and shiboken6, as well as other open-source components
+listed in THIRD_PARTY_NOTICES.txt.
+
+Notwithstanding Section 3 above, nothing in this Agreement restricts your rights
+under LGPL-3.0 with respect to those LGPL-licensed libraries. Specifically, you
+are expressly permitted to:
+  (a) modify the LGPL-3.0 libraries for your own use;
+  (b) replace the dynamically linked LGPL-3.0 library files located in the
+      installed application's `packages\PySide6` and `packages\shiboken6`
+      directories with compatible modified versions; and
+  (c) reverse engineer the Software solely to the extent necessary for debugging
+      your modifications to those LGPL-3.0 libraries.
+
+Full texts of the GNU LGPL v3.0 and GNU GPL v3.0 licenses and source code access
+details are provided in `THIRD_PARTY_NOTICES.txt` and the `licenses\` directory.
+
+5. LOCAL EXECUTION & USER RESPONSIBILITY
+NEAI Connect executes approved actions on local projects and supported desktop
+applications strictly under your signed-in Windows user account and configured
+workspace permissions. You are responsible for reviewing configured workspaces,
+keeping backups of local files, and revoking device access via https://neai.link
+if your device is lost or compromised.
+
+6. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+7. LIMITATION OF LIABILITY
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE
+LICENSOR BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR
+EXEMPLARY DAMAGES, OR LOSS OF DATA OR PROFITS, ARISING OUT OF OR IN CONNECTION
+WITH THE USE OR INABILITY TO USE THE SOFTWARE.
+
+8. TERMINATION
+This license terminates automatically if you breach its terms. Upon termination,
+you must uninstall and destroy all copies of the Software.
+
+9. CONTACT
+For licensing inquiries, third-party source requests, or security reports:
+  Nichervan Emad — nichervan_emad@neai.link — https://neai.link
